@@ -1,2 +1,2 @@
 # repo1
-Ejercio Duoc
+Ejercicio Duoc
